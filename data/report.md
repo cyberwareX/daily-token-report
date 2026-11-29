@@ -1,7 +1,6 @@
-# Token report 2026-11-28
+# Token report 2026-11-29
 
-## Changed since last check (1)
-- **Base AERO 0x9401...8631**: new flags: DEPLOYER_UNKNOWN, MINT_ENABLED, NO_EFFECTIVE_CONTROLLERS, SCAM_SIGNALS_INCOMPLETE, TRUSTED_ISSUER; flags cleared: CLEAN
+No changes since the last check.
 
 ## All tokens
 
