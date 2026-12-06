@@ -1,4 +1,4 @@
-# Token report 2026-12-05
+# Token report 2026-12-06
 
 No changes since the last check.
 
