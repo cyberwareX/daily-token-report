@@ -1,7 +1,6 @@
-# Token report 2026-12-28
+# Token report 2026-12-29
 
-## Changed since last check (1)
-- **Base honeypot-sample 0xb100...aace**: new flags: LOW_LIQUIDITY; flags cleared: SCAM_SIGNALS_INCOMPLETE
+No changes since the last check.
 
 ## All tokens
 
